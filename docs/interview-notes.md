@@ -1,47 +1,47 @@
-# Pulse Studio Interview Notes
+# Analytics Portfolio App Interview Notes
 
 ## Short Version
 
-Pulse Studio is a full-stack Next.js project that connects a premium landing page, Stripe Checkout, and a Postgres-backed waitlist form. I built it to show how a product page can support real conversion workflows instead of being only a static website.
+This is my personal data analyst portfolio website. It presents my skills, featured analytics projects, dashboard thinking, and contact links in a clear GitHub-ready format.
 
 ## 60-Second Explanation
 
-I built Pulse Studio as a deployable product launch app for small teams. The landing page explains the offer, the purchase panel starts a Stripe Checkout session through a server route, and the waitlist form validates submissions before saving them in Postgres.
+I built this portfolio app to show my analytics work in a way that is easy for recruiters and interviewers to understand. The homepage introduces me as a data analyst, lists my core tools, and presents project examples using a business-focused structure: problem, tools, and key insight.
 
-The main technical decisions were to keep payments on the server, validate inputs with Zod, and use a SQL migration so the database setup is repeatable. From a business perspective, the app supports two conversion paths: ready buyers can pay immediately, and interested teams can join the setup queue.
+I used Next.js, TypeScript, React, and CSS Modules. The goal was not just to create a nice website, but to create a portfolio system that I can keep expanding with real dashboard screenshots, individual case studies, and links to my data projects.
 
 ## STAR Answer
 
-**Situation:** A small product team needs a professional launch page, but also needs real conversion infrastructure behind it.
+**Situation:** I needed a professional way to present my data analysis projects online.
 
-**Task:** Build an app that can present the offer, accept payment, and capture qualified leads.
+**Task:** Build a portfolio that communicates business value, not just tools and screenshots.
 
-**Action:** I created a Next.js app with a polished landing page, a server-side Stripe Checkout route, a validated waitlist form, and a Postgres migration for lead storage.
+**Action:** I converted a Next.js project into a data analyst portfolio with sections for skills, projects, dashboard thinking, and contact information.
 
-**Result:** The project became a complete portfolio example that shows frontend design, backend API handling, validation, database persistence, and product thinking.
+**Result:** The project is now ready to publish on GitHub and deploy as a live portfolio site. It gives me a foundation for adding real dashboards, case studies, and project links.
 
 ## Technical Talking Points
 
-- Next.js route handlers keep Stripe and database logic server-side.
-- Zod schemas validate request bodies before processing.
-- Stripe Checkout avoids building a custom payment form and reduces payment handling complexity.
-- Postgres stores waitlist submissions in a structure that can support reporting later.
-- Environment variables make the app easier to deploy across local and production environments.
+- Built with Next.js and TypeScript.
+- Uses reusable data arrays for skills, metrics, and projects.
+- Uses CSS Modules for page-specific styling.
+- Includes responsive layout behavior for desktop and mobile.
+- Uses GitHub-friendly documentation with README, case study, and interview notes.
 
 ## Possible Interview Questions
 
-### Why did you use Stripe Checkout?
+### Why did you build a portfolio app?
 
-Stripe Checkout is faster and safer than building a custom card form. It keeps sensitive payment collection inside Stripe's hosted flow and lets the application focus on creating the checkout session and handling redirects.
+I wanted a central place to present my data projects professionally. A portfolio app lets me show not only the final dashboard, but also the business problem, tools, insights, and recommendations.
 
-### Why did you use Postgres?
+### How would you improve it?
 
-Postgres is reliable for structured lead data and easy to query later. It also makes the project more realistic because submitted leads can be analyzed, exported, or connected to a dashboard.
+I would add real dashboard screenshots, individual case study pages, a downloadable resume, and links to separate GitHub repositories for each data project.
 
-### What would you add next?
+### What does this project show about your analytics work?
 
-I would add an admin dashboard for waitlist submissions, campaign tracking parameters, and Stripe webhooks so completed purchases can be stored and compared with lead submissions.
+It shows that I understand how to communicate analysis clearly. I can structure a project around the business question, explain the tools used, and highlight the insight or recommendation that matters.
 
-### What business insight could this app support?
+### What would you add for a real employer-facing version?
 
-It could show which acquisition sources produce the most waitlist submissions, which setup priorities are most common, and how many visitors choose payment versus joining the setup queue.
+I would add live dashboard screenshots, project pages with datasets and methodology, SQL/Python code samples, and a short summary of the business impact for each project.
