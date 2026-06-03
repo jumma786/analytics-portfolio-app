@@ -1,0 +1,318 @@
+.page {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.hero {
+  position: relative;
+  min-height: calc(100svh - 2rem);
+  padding: 1rem 0 3rem;
+  display: grid;
+  align-content: space-between;
+  overflow: clip;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: 8% auto auto 58%;
+  width: 28rem;
+  height: 28rem;
+  background: radial-gradient(circle, rgba(255, 138, 61, 0.28), transparent 58%);
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+.topbar,
+.heroGrid,
+.metricsSection,
+.storySection,
+.purchaseSection,
+.waitlistSection,
+.statePage {
+  position: relative;
+  z-index: 1;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.brandSubline,
+.kicker,
+.sectionLabel,
+.metricItem span,
+.ghostLink,
+.stageLabel,
+.stateText {
+  color: var(--muted);
+}
+
+.brandSubline,
+.kicker,
+.stateText,
+.purchaseIntro p,
+.waitlistIntro p,
+.workflowList p,
+.metricItem span {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.ghostLink {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.2rem;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2rem;
+  align-items: end;
+  padding: 2rem 0 1rem;
+}
+
+.heroCopy {
+  max-width: 40rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.heroCopy h1,
+.storySection h2,
+.purchaseIntro h2,
+.waitlistIntro h2,
+.statePage h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.heroCopy h1 {
+  font-size: clamp(3.7rem, 9vw, 7.1rem);
+}
+
+.lead {
+  margin: 0;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primaryLink,
+.secondaryLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.95rem 1.35rem;
+  min-height: 3.2rem;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.primaryLink {
+  background: linear-gradient(135deg, #ff9d5d, var(--accent));
+  color: #0c1016;
+  font-weight: 700;
+}
+
+.secondaryLink {
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+.primaryLink:hover,
+.secondaryLink:hover {
+  transform: translateY(-2px);
+}
+
+.stage {
+  min-height: 28rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.stageShell {
+  position: relative;
+  width: min(100%, 31rem);
+  min-height: 24rem;
+  padding: 1.6rem;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04)),
+    linear-gradient(135deg, rgba(255, 138, 61, 0.22), rgba(109, 127, 255, 0.16));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.stageRows {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stageRows div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+}
+
+.stageRows strong,
+.metricItem strong {
+  font-size: 1.15rem;
+}
+
+.stageWave {
+  position: absolute;
+  inset: auto -15% -12% auto;
+  width: 22rem;
+  height: 22rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 245, 236, 0.8), rgba(255, 138, 61, 0.28), transparent 72%);
+  filter: blur(6px);
+  animation: drift 9s ease-in-out infinite;
+}
+
+.metricsSection {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem 0 3rem;
+}
+
+.metricItem {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 0.6rem;
+}
+
+.storySection,
+.purchaseSection,
+.waitlistSection {
+  display: grid;
+  gap: 2rem;
+  padding: 3.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.storySection {
+  grid-template-columns: 0.7fr 1.3fr;
+}
+
+.purchaseSection,
+.waitlistSection {
+  grid-template-columns: 0.85fr 1.15fr;
+}
+
+.sectionLabel {
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+}
+
+.storySection h2,
+.purchaseIntro h2,
+.waitlistIntro h2,
+.statePage h1 {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  max-width: 22rem;
+}
+
+.workflowList {
+  display: grid;
+  gap: 2rem;
+}
+
+.workflowList article {
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.workflowList h3 {
+  margin: 0 0 0.7rem;
+  font-size: 1.45rem;
+}
+
+.statePage {
+  width: min(720px, calc(100% - 2rem));
+  min-height: 100svh;
+  margin: 0 auto;
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-18px, -18px, 0) scale(1.06);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero {
+    min-height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .heroGrid,
+  .storySection,
+  .purchaseSection,
+  .waitlistSection,
+  .metricsSection {
+    grid-template-columns: 1fr;
+  }
+
+  .stage {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 1.25rem, 1200px);
+  }
+
+  .topbar,
+  .heroActions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(3.1rem, 18vw, 4.5rem);
+  }
+
+  .stageShell {
+    min-height: 19rem;
+  }
+}
