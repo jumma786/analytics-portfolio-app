@@ -28,3 +28,8 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 .vscode/
+
+# personal interview and application material — never publish
+docs/interview-notes.md
+docs/cv_*.md
+docs/medium-article.md
